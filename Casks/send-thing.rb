@@ -1,9 +1,9 @@
 cask "send-thing" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.0.5"
-  sha256 arm: "a246aea12292fa5d43c93aa6658fcbfba36fbde3d21ef9e3e021e8b219add8bf",
-         intel: "d6cfab9ee26136860bf54eba8bbad5dc98ec824e68eb0ebd677575f4b9a24be1"
+  version "0.0.6"
+  sha256 arm: "8d028885ca8dd59a4f8537393b4858e2abdb1ba78710c0712a1fb34bf93919aa",
+         intel: "e6d2f3e2592dc8e6bb809293b2d67a29432887936eb7bc069c8ca971d1affcb9"
 
   url "https://github.com/imprisonedmind/send-thing/releases/download/v#{version}/send-thing-macos-#{arch}.dmg"
   name "Send Thing"
